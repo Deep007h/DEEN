@@ -51,16 +51,16 @@ Experience pure, uninterrupted anime streaming without compromises:
 
 ---
 
-## ✨ Interface & 120Hz Fluid Experience
+## ✨ Interface & 120Hz/144Hz Fluid Experience
 
 DEEN was crafted to look and feel like a luxury flagship application:
 
-- **120Hz Hardware Refresh Rate Support**: Automatically unlocks 120Hz/90Hz/144Hz high refresh rate display modes on supported Android devices for silky-smooth 120fps system compositing.
-- **Auto-Hiding Top Bar**: Pinned, frosted-glass header with category filter pills that smoothly hides when scrolling down and reappears when scrolling up, with scoped pull-to-refresh.
-- **Butter-Smooth Detail Page Transitions**: Zero dropped frames and zero jitter when entering or exiting show detail pages via GPU layer caching and linear flight tweens.
-- **Obsidian & Electric Accent Aesthetic**: Designed with deep true-black OLED surfaces accented by electric lime highlights. Optimized for low-light viewing, power efficiency, and minimal eye strain.
-- **Frosted Glass Floating Navigation**: Floating pill navigation bar featuring real-time backdrop blur provides intuitive, one-handed navigation across screens.
-- **Tactile Micro-Interactions**: Spring-physics interactions, scale animations on button taps, and animated HUD gesture sliders.
+- **AMOLED Pure-Black UI & Bundled Inter Typography**: Deep true-black `#000000` OLED canvas (`#141417` / `#1A1A1A` surfaces) paired with crisp bundled `Inter` tight-tracked typography and continuous G2 squircle geometry (`ContinuousRectangleBorder`) across every card, sheet, and modal.
+- **Minimal Transparent Top Bar & Full-Bleed Hero**: Clean transparent header with the DEEN logo on the left and circular profile menu on the right floating directly over an edge-to-edge full-bleed Hero showcase that melts into `#000000`.
+- **Gacha Random Anime & Cover-Art Ambient Glow**: Editorial staggered `Random Anime` showcase with `Roll!!` shuffle and dynamic poster-extracted radial glow on Show Detail headers (`ScrollAwayCover`).
+- **120Hz/144Hz Hardware Refresh Rate Support**: Automatically unlocks 120Hz/90Hz/144Hz high refresh rate display modes (including Android 15+ frame-rate voting) and clamped boundary smooth scrolling with zero overscroll drift.
+- **Monochrome Floating Pill Navigation & Mini-Player**: Sleek centered icon-only floating pill nav bar with spring-sliding indicator alongside a compact 62dp Resume Mini-Player pill.
+- **Tactile 3D Micro-Interactions**: Finger-aware 3D card tilt (`PressableScale`), squircle Hero transitions, shimmer skeleton bones, and top-anchored spring notifications.
 
 ---
 
@@ -205,13 +205,13 @@ Verify the authenticity of your downloaded package against the official release 
 # Android Release Packages (v2.2)
 # ==========================================
 app-arm64-v8a-release.apk:
-8a0b6fac736944e5f67a14104cd287d8937c3a4388f3b5e6d598ac8f5fe2071b
+a36ebf94fec14222599bc2b7f29b6e256386bc228c476a49d3a50c31191df9f5
 
 app-armeabi-v7a-release.apk:
-738b45d4ab9be4ae8204fd1b369c5cc8d2c93e6992e833a32d8401d088eeb145
+75fdebe4ce5c8cbd8c3b649e844799f1b1fec8194469ba48b9ca4e694821cb11
 
 app-x86_64-release.apk:
-c28988ebb3f6ed7923bae276200d8939ddaa9a34864f6cb45f5fae6d8182685c
+3c89972239fcbfb46508921e096c95821acb53f4bd3ab88d9b10a48b1e1243c4
 
 # ==========================================
 # Linux Desktop Packages (v2.1.0)
